@@ -1,0 +1,2 @@
+install:
+  - mvn install:install-file -Dfile=PayLib-debug.aar -DgroupId=com.github.YOUR_USERNAME -DartifactId=PayLib -Dversion=1.0.0 -Dpackaging=aar -DgeneratePom=true
