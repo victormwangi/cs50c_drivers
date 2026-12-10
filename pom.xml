@@ -5,7 +5,7 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.github.YOUR_USERNAME</groupId>
+    <groupId>com.github.victormwangi</groupId>
     <artifactId>PayLib</artifactId>
     <version>1.0.0</version>
     <packaging>aar</packaging>
